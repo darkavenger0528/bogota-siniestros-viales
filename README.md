@@ -88,3 +88,14 @@ jupyter notebook Proyecto_DataXperience_Justin_Moreno.ipynb
 ## Contexto y relevancia
 
 Los siniestros viales en Bogotá no solo generan víctimas — bloquean vías clave y afectan la movilidad de miles de personas diariamente. Este análisis se alinea con principios de **sostenibilidad** (movilidad fluida = menos emisiones) y **transparencia** (datos abiertos, análisis documentado y reproducible).
+
+---
+
+## Dataset
+
+El dataset **no está incluido** en este repositorio por su tamaño (~199k filas).
+
+Descárgalo directamente desde:
+**[Datos Abiertos Bogotá — Histórico Siniestros](https://datosabiertos.bogota.gov.co/dataset/historico-siniestros-bogota-d-c)**
+
+Guarda el archivo como `historico_siniestros_bogota_d_c_-.csv` en la raíz del proyecto.
